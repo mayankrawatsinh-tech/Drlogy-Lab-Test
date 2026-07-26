@@ -72,6 +72,7 @@ Your medical test report has been verified successfully.
 
 <a href="YOUR_PDF_LINK_HERE" target="_blank">
 View PDF
+    <a href="YOUR_PDF_LINK_HERE" target="_blank">
 </a>
 
 </div>
